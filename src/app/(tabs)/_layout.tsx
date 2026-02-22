@@ -30,6 +30,15 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="albina-onnishka"
+        options={{
+          title: 'Navigation',
+          tabBarIcon: ({ color }) => (
+            <IconSymbol size={28} name="location.fill" color={color} />
+          ), 
+        }}
+      />    
     </Tabs>
   );
 }
